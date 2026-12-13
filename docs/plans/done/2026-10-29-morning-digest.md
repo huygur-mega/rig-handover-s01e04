@@ -77,3 +77,15 @@ page again with `LANE_MARKER` unset (the banner reads "no marker set") and uploa
 link. Move this plan to `docs/plans/done/` with its issue list.
 
 Done when: the preview link no longer shows the lane marker.
+
+## Issues
+
+1. Run log reader + src/digest/types.ts (§ 1)
+2. Digest page: GET /digest/:night (§ 2a)
+3. Digest JSON: GET /api/digest/:night (§ 2b)
+4. Status board: link each night to its digest with counts (§ 2c)
+5. Route tests for digest page and JSON (§ 2d)
+6. Preview: save /digest/2026-10-28 as HTML, publish, send link (§ 3)
+7. Clean up: remove marker from preview, archive plan (§ 4)
+
+All on GitHub, label `plan:morning-digest`.
